@@ -1,0 +1,12 @@
+[DEFAULT]
+bantime = {{ ban_time }}
+findtime = {{ find_time }}
+maxretry = {{ max_retry }}
+ignoreip = 127.0.0.1/8 ::1
+
+[sshd]
+enabled = true
+port = {{ ssh_port }}
+filter = sshd
+logpath = {{ fail2ban_logpath }}
+maxretry = {{ max_retry }}

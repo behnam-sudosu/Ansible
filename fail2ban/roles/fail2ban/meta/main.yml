@@ -1,0 +1,17 @@
+---
+galaxy_info:
+  role-name: fail2ban
+  author: Behnam Emami
+  description: Role to configure fail2ban on remote servers
+  platforms:
+    - name: Ubuntu
+      versions:
+        - all
+
+    - name: Debian
+      versions:
+        - all
+
+    - name: Centos
+      versions:
+        - all

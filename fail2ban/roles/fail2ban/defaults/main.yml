@@ -1,0 +1,6 @@
+---
+ssh_port: 2204
+ban_time: 7200
+find_time: 60
+max_retry: 3
+fail2ban_logpath: /var/log/auth.log
